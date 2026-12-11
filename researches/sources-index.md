@@ -102,14 +102,15 @@ History:
 ## https://github.com/anthropics/claude-code/releases
 
 ```yaml
-last_scan: 2026-12-10T22:12:00Z
+last_scan: 2026-12-11T23:04:00Z
 status: changed
-run_id: 48659796422
+run_id: 48894552764
 ```
 
-**Summary:** v2.1.345 (Dec 10): auto mode ignores approvals from hooks defined in skills/commands/agents (plugin/user-settings hooks still approve); hooks get `model` + `context_window_size`; async-hook exit 2 surfaces to Claude; plugin/marketplace.json load fixes. v2.1.341 (Dec 9): plugin load speedup, FileChanged hook freeze fix. No manifest or frontmatter schema change. Earlier: v2.1.340 64 KB frontmatter cap (iEvo ~4 KB, unaffected).
+**Summary:** v2.1.346 (Dec 11): sandbox.allowNewRepositories (macOS), plugin uninstall secrets warning, OTEL_LOG_SYSTEM_PROMPTS, fixes for skills `context: fork` reporting and cp/sed permission prompts in skill folders; no manifest/frontmatter change. Earlier: v2.1.345 (Dec 10): auto mode ignores approvals from hooks defined in skills/commands/agents (plugin/user-settings hooks still approve); hooks get `model` + `context_window_size`; async-hook exit 2 surfaces to Claude; plugin/marketplace.json load fixes. v2.1.341 (Dec 9): plugin load speedup, FileChanged hook freeze fix. No manifest or frontmatter schema change. Earlier: v2.1.340 64 KB frontmatter cap (iEvo ~4 KB, unaffected).
 
 History:
+- 2026-12-11T23:04:00Z — changed: v2.1.346 (OTel additions, sandbox.allowNewRepositories, fork-skill/permission fixes); no manifest/frontmatter change; no iEvo action
 - 2026-12-10T22:12:00Z — changed: v2.1.341 + v2.1.345; no manifest/frontmatter change; no iEvo action
 - 2026-12-09T20:17:00Z — changed: v2.1.337/339/340 (64 KB frontmatter cap, skills `background` key, plugin install changes); iEvo unaffected, no action. Fetch truncated at 100k of 125k chars
 - 2026-12-04T14:35:00Z — changed: v2.1.336 (plugin validate bin/ warning, plugin update fixes); iEvo unaffected, no action
