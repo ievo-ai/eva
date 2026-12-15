@@ -102,14 +102,15 @@ History:
 ## https://github.com/anthropics/claude-code/releases
 
 ```yaml
-last_scan: 2026-12-13T21:07:00Z
-status: unchanged
-run_id: 49163913946
+last_scan: 2026-12-15T01:03:00Z
+status: changed
+run_id: 49434674924
 ```
 
-**Summary:** v2.1.346 (Dec 11): sandbox.allowNewRepositories (macOS), plugin uninstall secrets warning, OTEL_LOG_SYSTEM_PROMPTS, fixes for skills `context: fork` reporting and cp/sed permission prompts in skill folders; no manifest/frontmatter change. Earlier: v2.1.345 (Dec 10): auto mode ignores approvals from hooks defined in skills/commands/agents (plugin/user-settings hooks still approve); hooks get `model` + `context_window_size`; async-hook exit 2 surfaces to Claude; plugin/marketplace.json load fixes. v2.1.341 (Dec 9): plugin load speedup, FileChanged hook freeze fix. No manifest or frontmatter schema change. Earlier: v2.1.340 64 KB frontmatter cap (iEvo ~4 KB, unaffected).
+**Summary:** v2.1.347 (Dec 14): `$N` skill-argument substitution is now one digit (prices like `$20` no longer overwritten; iEvo has no `$NN` usage), subagents can write report/summary/findings/analysis `.md` files again, `disableDirectMcpSkills` for MCP-server skills on clouds, `/eval-builder`, rm-home-folder guard, SessionStart CLAUDE_ENV_FILE duplicate-append fix; no manifest/frontmatter change. Earlier: v2.1.346 (Dec 11) sandbox.allowNewRepositories, OTel additions.
 
 History:
+- 2026-12-15T01:03:00Z — changed: v2.1.347 (`$N` one-digit args, subagent .md write fix, disableDirectMcpSkills); grepped skills plugin for `$NN`: none; no iEvo action
 - 2026-12-13T21:07:00Z — unchanged: v2.1.346 still latest (release list checked via gh); no iEvo action
 - 2026-12-12T21:50:00Z — unchanged: v2.1.346 still latest; extra v2.1.346 notes (plugin validate bin/ now a note, auto mode checks hook-run scripts, claude -p exits 1 on skill prompt-build failure); no iEvo action
 - 2026-12-11T23:04:00Z — changed: v2.1.346 (OTel additions, sandbox.allowNewRepositories, fork-skill/permission fixes); no manifest/frontmatter change; no iEvo action
