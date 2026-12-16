@@ -102,14 +102,15 @@ History:
 ## https://github.com/anthropics/claude-code/releases
 
 ```yaml
-last_scan: 2026-12-16T02:04:00Z
-status: changed
-run_id: 49698140210
+last_scan: 2026-12-16T16:53:00Z
+status: unchanged
+run_id: 49851880454
 ```
 
 **Summary:** v2.1.348 (Dec 15): `UserPromptSubmit` hooks gain `attachments` input, `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`, plugin marketplace updates no longer delete unpushed local changes (moved to `~/.claude/plugins/.trash`), auto plugin updates no longer replace a working plugin when npm packages fail to install, `git-subdir` private-repo install fix on macOS, subagents get new folder's CLAUDE.md after `/cd`. No manifest/frontmatter change; iEvo plugin has no hooks dir, no action.
 
 History:
+- 2026-12-16T16:53:00Z — unchanged: v2.1.348 (Dec 15) still latest; no iEvo action
 - 2026-12-16T02:04:00Z — changed: v2.1.348 (UserPromptSubmit `attachments`, plugin update safety fixes, `/cd` CLAUDE.md for subagents); no manifest/frontmatter change; no iEvo action
 - 2026-12-15T01:03:00Z — changed: v2.1.347 (`$N` one-digit args, subagent .md write fix, disableDirectMcpSkills); grepped skills plugin for `$NN`: none; no iEvo action
 - 2026-12-13T21:07:00Z — unchanged: v2.1.346 still latest (release list checked via gh); no iEvo action
