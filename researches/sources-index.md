@@ -102,14 +102,15 @@ History:
 ## https://github.com/anthropics/claude-code/releases
 
 ```yaml
-last_scan: 2026-12-15T01:03:00Z
+last_scan: 2026-12-16T02:04:00Z
 status: changed
-run_id: 49434674924
+run_id: 49698140210
 ```
 
-**Summary:** v2.1.347 (Dec 14): `$N` skill-argument substitution is now one digit (prices like `$20` no longer overwritten; iEvo has no `$NN` usage), subagents can write report/summary/findings/analysis `.md` files again, `disableDirectMcpSkills` for MCP-server skills on clouds, `/eval-builder`, rm-home-folder guard, SessionStart CLAUDE_ENV_FILE duplicate-append fix; no manifest/frontmatter change. Earlier: v2.1.346 (Dec 11) sandbox.allowNewRepositories, OTel additions.
+**Summary:** v2.1.348 (Dec 15): `UserPromptSubmit` hooks gain `attachments` input, `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`, plugin marketplace updates no longer delete unpushed local changes (moved to `~/.claude/plugins/.trash`), auto plugin updates no longer replace a working plugin when npm packages fail to install, `git-subdir` private-repo install fix on macOS, subagents get new folder's CLAUDE.md after `/cd`. No manifest/frontmatter change; iEvo plugin has no hooks dir, no action.
 
 History:
+- 2026-12-16T02:04:00Z — changed: v2.1.348 (UserPromptSubmit `attachments`, plugin update safety fixes, `/cd` CLAUDE.md for subagents); no manifest/frontmatter change; no iEvo action
 - 2026-12-15T01:03:00Z — changed: v2.1.347 (`$N` one-digit args, subagent .md write fix, disableDirectMcpSkills); grepped skills plugin for `$NN`: none; no iEvo action
 - 2026-12-13T21:07:00Z — unchanged: v2.1.346 still latest (release list checked via gh); no iEvo action
 - 2026-12-12T21:50:00Z — unchanged: v2.1.346 still latest; extra v2.1.346 notes (plugin validate bin/ now a note, auto mode checks hook-run scripts, claude -p exits 1 on skill prompt-build failure); no iEvo action
