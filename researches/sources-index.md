@@ -102,14 +102,15 @@ History:
 ## https://github.com/anthropics/claude-code/releases
 
 ```yaml
-last_scan: 2026-12-17T12:40:00Z
+last_scan: 2026-12-18T12:17:00Z
 status: changed
-run_id: 50054980361
+run_id: 50293389174
 ```
 
-**Summary:** v2.1.349-351 (Dec 16): 350/351 are bug-fix only. 349 adds a built-in Claude Platform docs plugin, stops loading uninstalled plugins from project `enabledPlugins`, makes `claude plugin validate` warn on marketplace entries whose `hooks` is a file path or array, raises the default subagent concurrency cap to 64 (`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`), and fixes `context: fork` skill output in `-p`/SDK. No manifest or frontmatter change. No iEvo action. Prior: v2.1.348 (Dec 15): `UserPromptSubmit` hooks gain `attachments` input, `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`, plugin marketplace updates no longer delete unpushed local changes (moved to `~/.claude/plugins/.trash`), auto plugin updates no longer replace a working plugin when npm packages fail to install, `git-subdir` private-repo install fix on macOS, subagents get new folder's CLAUDE.md after `/cd`. No manifest/frontmatter change; iEvo plugin has no hooks dir, no action.
+**Summary:** v2.1.352 (Dec 17): new `pluginRedirects` managed setting (org redirects a plugin to a vetted marketplace copy), plugin MCP/skill/agent loading fixes for server-managed settings, `/reload-plugins` restarts failed local MCP servers, `claude --agent` steps down when `model: opus` is unavailable, subagent resume/stop fixes, managed `PreToolUse` `updatedInput` fix. No manifest or frontmatter change. No iEvo action. Prior: v2.1.349-351 (Dec 16): 350/351 are bug-fix only. 349 adds a built-in Claude Platform docs plugin, stops loading uninstalled plugins from project `enabledPlugins`, makes `claude plugin validate` warn on marketplace entries whose `hooks` is a file path or array, raises the default subagent concurrency cap to 64 (`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`), and fixes `context: fork` skill output in `-p`/SDK. No manifest or frontmatter change. No iEvo action. Prior: v2.1.348 (Dec 15): `UserPromptSubmit` hooks gain `attachments` input, `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`, plugin marketplace updates no longer delete unpushed local changes (moved to `~/.claude/plugins/.trash`), auto plugin updates no longer replace a working plugin when npm packages fail to install, `git-subdir` private-repo install fix on macOS, subagents get new folder's CLAUDE.md after `/cd`. No manifest/frontmatter change; iEvo plugin has no hooks dir, no action.
 
 History:
+- 2026-12-18T12:17:00Z — changed: v2.1.352 (`pluginRedirects` managed setting, plugin/subagent fixes); no manifest/frontmatter change; no iEvo action. iEvo marketplace.json confirmed to have no `hooks` key (clears the v2.1.349 validate-warning check)
 - 2026-12-17T12:40:00Z — changed: v2.1.349-351 (built-in Claude Platform plugin, `claude plugin validate` warns on marketplace `hooks` path/array, subagent cap 64, `context: fork` -p fix); no manifest/frontmatter change; no iEvo action
 - 2026-12-16T16:53:00Z — unchanged: v2.1.348 (Dec 15) still latest; no iEvo action
 - 2026-12-16T02:04:00Z — changed: v2.1.348 (UserPromptSubmit `attachments`, plugin update safety fixes, `/cd` CLAUDE.md for subagents); no manifest/frontmatter change; no iEvo action
