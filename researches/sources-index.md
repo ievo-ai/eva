@@ -102,14 +102,15 @@ History:
 ## https://github.com/anthropics/claude-code/releases
 
 ```yaml
-last_scan: 2026-12-24T13:31:00Z
-status: changed
-run_id: 51595193204
+last_scan: 2026-12-25T13:22:00Z
+status: unchanged
+run_id: 51791574260
 ```
 
-**Summary:** v2.1.358 (Dec 24) is a Windows Git Bash auto-mode `rm` check improvement only; no iEvo action. Prior: v2.1.356 (Dec 22) and v2.1.357 (Dec 23) are both "Bug fixes and reliability improvements" only (checked via `gh api releases`). Prior: v2.1.354 skill `model` fixes + subagent fixes, v2.1.355 bug-fix only. No manifest/frontmatter change; no iEvo action.
+**Summary:** unchanged from previous (v2.1.358 (Dec 24) is a Windows Git Bash auto-mode `rm` check improvement only; no iEvo action). Prior: v2.1.356 (Dec 22) and v2.1.357 (Dec 23) are both "Bug fixes and reliability improvements" only (checked via `gh api releases`). Prior: v2.1.354 skill `model` fixes + subagent fixes, v2.1.355 bug-fix only. No manifest/frontmatter change; no iEvo action.
 
 History:
+- 2026-12-25T13:22:00Z — unchanged: v2.1.358 (Dec 24) still latest via `gh api releases`; no iEvo action
 - 2026-12-24T13:31:00Z — changed: v2.1.358 (Windows auto-mode `rm` check in Git Bash); no manifest/frontmatter change; no iEvo action
 - 2026-12-23T13:24:00Z — changed: v2.1.356 + v2.1.357, both bug-fix only; no manifest/frontmatter change; no iEvo action
 - 2026-12-22T13:45:00Z — changed: v2.1.354 (skill `model` fixes, subagent fixes) + v2.1.355 (bug-fix only); no manifest/frontmatter change; no iEvo action
