@@ -102,14 +102,15 @@ History:
 ## https://github.com/anthropics/claude-code/releases
 
 ```yaml
-last_scan: 2026-12-28T15:57:00Z
+last_scan: 2026-12-29T14:45:00Z
 status: unchanged
-run_id: 52331146791
+run_id: 52544512793
 ```
 
 **Summary:** unchanged from previous (v2.1.358 (Dec 24) is a Windows Git Bash auto-mode `rm` check improvement only; no iEvo action). Prior: v2.1.356 (Dec 22) and v2.1.357 (Dec 23) are both "Bug fixes and reliability improvements" only (checked via `gh api releases`). Prior: v2.1.354 skill `model` fixes + subagent fixes, v2.1.355 bug-fix only. No manifest/frontmatter change; no iEvo action.
 
 History:
+- 2026-12-29T14:45:00Z — unchanged: v2.1.358 (Dec 24) still latest via `gh release list`; no iEvo action
 - 2026-12-28T15:57:00Z — unchanged: v2.1.358 (Dec 24) still latest via `gh release list`; no iEvo action
 - 2026-12-27T12:53:00Z — unchanged: v2.1.358 (Dec 24) still latest via `gh release list`; no iEvo action
 - 2026-12-26T12:41:00Z — unchanged: v2.1.358 (Dec 24) still latest via `gh release list`; no iEvo action
